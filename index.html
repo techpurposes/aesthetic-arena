@@ -72,8 +72,13 @@ header.nav.solid{background:#050505}
 .mq.fl{background:var(--flood);color:#fff;border-color:var(--flood)}.mq.fl span.o{-webkit-text-stroke-color:#fff}
 /* statement */
 .st{padding:clamp(100px,16vw,220px) var(--pad);max-width:1400px;margin:0 auto;position:relative}
-.st p{font-family:var(--disp);font-weight:200;font-size:clamp(34px,6.6vw,104px);line-height:1.05;letter-spacing:.02em;text-transform:uppercase}
-.st p span{opacity:.14;transition:opacity .25s}.st p span.on{opacity:1}
+.st p{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em .35em;text-transform:uppercase;line-height:.92}
+.st p span{opacity:.12;transition:opacity .5s,transform .7s cubic-bezier(.2,.7,.2,1);transform:translateY(24px);display:inline-block}
+.st p span.on{opacity:1;transform:none}
+.st .sm{font-family:var(--body);font-weight:300;font-size:clamp(16px,2vw,28px);letter-spacing:.5em}
+.st .xl{font-family:var(--disp);font-weight:600;font-size:clamp(90px,17vw,270px);color:#3a5bff;letter-spacing:.01em}
+.st .ol{font-family:var(--disp);font-weight:100;font-size:clamp(80px,15vw,240px);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.st .ol.on{color:transparent}
 .st .by{margin-top:50px;font-size:13px;color:var(--mute)}
 /* furniture */
 .side{position:absolute;top:50%;writing-mode:vertical-rl;font-size:12px;letter-spacing:.5em;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:18px;font-weight:300}
@@ -216,7 +221,7 @@ footer .wm{font-family:var(--disp);font-weight:100;font-size:20.5vw;line-height:
 
 <section class="st" id="about">
  <span class="side lft caps" style="left:8px">Since day one <span>+</span></span>
- <p id="stm">Brick walls. Heavy iron. Honest coaching. No fluff, no shortcuts, just a room built for people who want to change how they look and feel.</p>
+ <p id="stm"><span class="sm">Built for</span><span class="xl">the ones</span><span class="sm">who</span><span class="ol">show up</span></p>
  <div class="by caps rv">Aesthetic Arena Fitness Center · Old Panvel</div>
 </section>
 
@@ -343,7 +348,7 @@ footer .wm{font-family:var(--disp);font-weight:100;font-size:20.5vw;line-height:
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){(e.target._t||e.target).classList.add('in');io.unobserve(e.target)}})},{threshold:.05});
  $('.rv,.rc').forEach(function(e){if(e.classList.contains('rc')){var w=e.parentElement;w._t=e;io.observe(w)}else io.observe(e)});
  /* statement fill */
- var stm=document.getElementById('stm');stm.innerHTML=stm.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');var sw=$('span',stm);
+ var stm=document.getElementById('stm');var sw=$('span',stm);
  /* hot spots */
  var cap=document.getElementById('hotcap');
  $('.hot').forEach(function(h){h.addEventListener('click',function(){var was=h.classList.contains('on');$('.hot').forEach(function(x){x.classList.remove('on')});if(!was){h.classList.add('on');cap.textContent=h.dataset.c}else cap.textContent='Tap a + to look around'})});
