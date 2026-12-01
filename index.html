@@ -86,13 +86,13 @@ header.nav.solid{background:#050505}
 .plus{position:absolute;font-weight:200;font-size:22px;line-height:1;opacity:.8}
 /* flood */
 .flood{background:var(--flood);color:#fff;position:relative;padding:clamp(90px,12vw,170px) 0;overflow:hidden}
-.flood .in{max-width:1100px;margin:0 auto;padding:0 clamp(44px,6vw,60px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px)}
-.res{position:relative;padding-top:clamp(60px,8vw,110px)}
+.flood .wrap{max-width:1100px;margin:0 auto;padding:0 clamp(44px,6vw,60px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px)}
+.res{position:relative;padding-top:clamp(60px,8vw,110px);border-top:1px solid #ffffff66;display:block}
 .res .g{position:absolute;left:-.04em;top:-.1em;font-family:var(--disp);font-weight:100;font-size:clamp(150px,17vw,250px);line-height:1;color:var(--ghost);z-index:0;will-change:transform}
 .res>*:not(.g){position:relative;z-index:1}
 .res small{display:block;font-size:12px;letter-spacing:.4em;text-transform:uppercase;margin-bottom:14px}
 .res h3{font-family:var(--disp);font-weight:300;font-size:clamp(26px,3vw,38px);letter-spacing:.14em;text-transform:uppercase;line-height:1.1;margin-bottom:14px}
-.res p{font-size:clamp(16px,1.4vw,19px);line-height:1.45;max-width:24ch}
+.res p{font-size:clamp(16px,1.4vw,19px);line-height:1.45;max-width:26ch}
 /* programs (pinned horizontal) */
 .prog{position:relative;background:var(--bg)}
 .prog .pin{position:sticky;top:0;height:100svh;overflow:hidden}
@@ -148,7 +148,7 @@ header.nav.solid{background:#050505}
 .gal .row img:hover{filter:none;transform:scale(1.03)}
 /* words */
 .words{padding:clamp(100px,14vw,200px) var(--pad);background:var(--flood);color:#fff;position:relative;overflow:hidden}
-.words .in{max-width:1200px;margin:0 auto;position:relative}
+.words .wrap{max-width:1200px;margin:0 auto;position:relative}
 .words .q{font-family:var(--disp);font-weight:200;font-size:clamp(32px,5.2vw,76px);line-height:1.08;text-transform:uppercase;letter-spacing:.02em;min-height:5.4em;transition:opacity .4s,transform .4s}
 .words .q.o{opacity:0;transform:translateY(24px)}
 .words .who{margin-top:26px;font-size:13px;letter-spacing:.4em;text-transform:uppercase}
@@ -181,7 +181,7 @@ footer .wm{font-family:var(--disp);font-weight:100;font-size:20.5vw;line-height:
 @media(max-width:900px){
  header.nav{grid-template-columns:auto 1fr auto}.nav .logo{display:none}.nav .mlogo{display:block;text-align:center}.nav .menubtn .t{display:none}
  .nav .l,.nav .r{gap:10px}
- .flood .in{grid-template-columns:1fr;gap:6px;padding:0 48px}
+ .flood .wrap{grid-template-columns:1fr;gap:6px;padding:0 48px}
  .res{padding-top:78px;padding-bottom:20px}.res .g{font-size:150px}
  .prog{height:auto!important}.prog .pin{position:relative;height:auto;overflow:visible}.prog .trk{display:block;transform:none!important}
  .prog .head{position:relative;left:auto;top:auto;padding:80px 48px 0}.dots{display:none}
@@ -228,7 +228,7 @@ footer .wm{font-family:var(--disp);font-weight:100;font-size:20.5vw;line-height:
 <section class="flood" id="why">
  <span class="side lft">Why Arena <span>+</span></span><span class="side rgt">Results <span>+</span></span>
  <span class="plus" style="left:clamp(14px,2vw,30px);top:34px">+</span><span class="plus" style="right:clamp(14px,2vw,30px);bottom:34px">+</span>
- <div class="in">
+ <div class="wrap">
   <div class="res rv"><div class="g" data-p=".06">1</div><small>Result 1</small><h3>Lose weight</h3><p>Fat loss plans built around a real routine, not a crash week.</p></div>
   <div class="res rv" style="--d:.1s"><div class="g" data-p=".1">2</div><small>Result 2</small><h3>Gain weight</h3><p>Free weights, racks and benches to add size and strength.</p></div>
   <div class="res rv" style="--d:.2s"><div class="g" data-p=".14">3</div><small>Result 3</small><h3>Diet and nutrition</h3><p>Guidance on food, and a supplement shelf in the gym.</p></div>
@@ -282,7 +282,7 @@ footer .wm{font-family:var(--disp);font-weight:100;font-size:20.5vw;line-height:
 
 <section class="words" id="words">
  <div class="ghost" data-p=".05">&ldquo;</div>
- <div class="in">
+ <div class="wrap">
   <a class="g" href="https://www.google.com/maps/search/?api=1&query=Aesthetic+Arena+Fitness+Center+Old+Panvel" target="_blank" rel="noopener">4.6 on Google · 135 reviews +</a>
   <h2 class="rv">Member words</h2>
   <div class="q" id="q"></div>
