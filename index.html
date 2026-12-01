@@ -219,6 +219,12 @@ header.nav{height:68px;background:#050505;border-bottom:1px solid #ffffff33}
 @keyframes cpin{to{clip-path:inset(0)}}@keyframes cpd{from{transform:translateY(-4%) scale(1.04)}to{transform:translateY(4%) scale(1.04)}}
 @media(max-width:700px){.col4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.col4 .cp{animation:none;clip-path:none}.col4 .cp img{animation:none}}
+.hero .strip{display:flex;justify-content:center;align-items:center;grid-template-columns:none;height:clamp(84px,11vh,112px)}
+.strip .c2{border:0;animation:blink 2s ease-in-out infinite}
+.strip .c2 small{color:#fff;font-size:13px}
+.strip .c2 span{height:34px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.strip .c2{animation:none}}
 </style>
 </head>
 <body>
@@ -240,7 +246,7 @@ header.nav{height:68px;background:#050505;border-bottom:1px solid #ffffff33}
 <section class="hero" id="top">
  <div class="col4"><div class="cp"><img src="img/iron.jpg" alt="Gym floor with brick wall and dumbbell rack" fetchpriority="high"></div><div class="cp"><img src="img/teal.jpg" alt="Athlete in haze with barbell"></div><div class="cp"><img src="img/s_dead.jpg" alt="Lifter in a dark gym"></div><div class="cp"><img src="img/pull.jpg" alt="Pull-up on a brick wall"></div></div>
 
- <div class="strip"><a class="c1" href="https://www.google.com/maps/search/?api=1&query=Aesthetic+Arena+Fitness+Center+Old+Panvel" target="_blank" rel="noopener"><small>Find us</small><b>Old Panvel</b><i>&nearr;</i></a><div class="c2"><small>Scroll</small><span></span></div><div class="c3"><small>Opens</small><b>6 AM</b></div></div>
+ <div class="strip"><div class="c2"><small>Scroll</small><span></span></div></div>
 </section>
 
 <div class="mq fl" data-s="1"><div class="t"><span>Weight loss +</span><span class="o">Weight gain +</span><span>Fat loss +</span><span class="o">Diet &amp; nutrition +</span></div></div>
